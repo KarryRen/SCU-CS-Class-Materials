@@ -290,6 +290,7 @@ SCU-CS-Class-Materials/
             ├── Zitann_2024_95
             ├── MountMist_2024_93
             ├── Luka_2025_89
+            ├── Nancy_2025_93
         ├── （必修）现代软件工程（双语）
             ├── Karry_2022_96
             ├── Kimokcheon_2023_90
@@ -297,11 +298,13 @@ SCU-CS-Class-Materials/
             ├── MountMist_2024_89
             ├── Luka_2025_91
             ├── StrayerSQH_2023_93
+            ├── Nancy_2025_XX
         ├── （必修）现代软件工程课程设计_软工实验
             ├── Kimokcheon_2023_98 #含有 "实验室人员管理系统" 一系列配套文档和源码
             ├── Karry_2022_95 # 含有 "图书管理系统" 源码和汇报 updating 🔥
             ├── MountMist_2024_88 #含有“智慧夜市管理系统”系列文档，但不含源码
             ├── leafevans_2026_xx # 含课程设计报告
+            ├── Nancy_2025_92
         ├── （必修）研究与开发实践_研开
             ├── Karry_2022_98 # 含有 "物业管理系统" 源码和系统文档 updating 🔥
             ├── MountMist_2024_90 # 小游戏“Ark-knights”源码（仅地址）及报告
@@ -311,6 +314,7 @@ SCU-CS-Class-Materials/
             ├── Zitann_2024_xx
             ├── Luka_2025_xx
             ├── StrayerSQH_2023_91
+            ├── Nancy_2025_89
         ├── （必修）计算机网络课程设计_计网实验
             ├── Kimokcheon_2023_99
             ├── Zitann_2024_xx
@@ -318,6 +322,7 @@ SCU-CS-Class-Materials/
             ├── MountMist_2024_93
             ├── Luka_2025_99
             ├── StrayerSQH_2023_99
+            ├── Nancy_2025_100
         ├── （必修）金融计量学
             ├── Karry_2022_94 # 含 "课堂作业" updating 🔥
         ├── （选修）类脑计算基础
@@ -377,6 +382,7 @@ SCU-CS-Class-Materials/
 18. [**leafevans**](https://github.com/leafevans)
 19. [**L77Doncic**](https://github.com/L77Doncic)
 20. [**StrayerSQH**](https://github.com/StrayerSQH)
+21. [**Nancy**](https://github.com/Rannn3)
 
 
 
