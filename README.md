@@ -223,6 +223,7 @@ SCU-CS-Class-Materials/
             ├── MountMist_2024_87
             ├── Zitann_2024_95
             ├── StrayerSQH_2023_94
+            ├── hamburtab_2026_91
         ├── （必修）微机系统与接口技术实验_微机接口实验
             ├── Karry_2022_95 # 含所有 "实验报告"
             ├── Frank_2022_95 # 含所有 "实验报告"
@@ -383,6 +384,7 @@ SCU-CS-Class-Materials/
 19. [**L77Doncic**](https://github.com/L77Doncic)
 20. [**StrayerSQH**](https://github.com/StrayerSQH)
 21. [**Nancy**](https://github.com/Rannn3)
+22. [**hamburtab**](https://github.com/hamburtab)
 
 
 
