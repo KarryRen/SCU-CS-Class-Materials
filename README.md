@@ -119,6 +119,7 @@ SCU-CS-Class-Materials/
             ├── Orderheart_2023_xx
             ├── 57UU_2024_92 # 含"3 次实验报告"
             ├── Tangerin_2026_90
+            ├── hamburtab_2026_91
         ├── （必修）线性代数（理工）_线代
             ├── Ayin_2023_xx
             ├── Orderheart_2023_xx
@@ -383,6 +384,7 @@ SCU-CS-Class-Materials/
 19. [**L77Doncic**](https://github.com/L77Doncic)
 20. [**StrayerSQH**](https://github.com/StrayerSQH)
 21. [**Nancy**](https://github.com/Rannn3)
+22. [**hamburtab**](https://github.com/hamburtab)
 
 
 
