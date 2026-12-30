@@ -190,6 +190,7 @@ SCU-CS-Class-Materials/
             ├── assumeengage_2024_xx
             ├── Tangerin_2026_xx
             ├── StrayerSQH_2023_93
+            ├── hamburtab_2026_93
         ├── （必修）计算机组成原理实验_计组实验
             ├── Kimokcheon_2022_100
             ├── MountMist_2023_95
@@ -383,6 +384,7 @@ SCU-CS-Class-Materials/
 19. [**L77Doncic**](https://github.com/L77Doncic)
 20. [**StrayerSQH**](https://github.com/StrayerSQH)
 21. [**Nancy**](https://github.com/Rannn3)
+22. [**hamburtab**](https://github.com/hamburtab)
 
 
 
